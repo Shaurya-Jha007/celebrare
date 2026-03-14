@@ -1,5 +1,6 @@
 import usePhotosHook from "./hooks/usePhotosHook";
 import spinner from "../public/Infinity@1x-1.0s-200px-200px.svg";
+import PhotosGrid from "./components/PhotosGrid";
 
 function App() {
   const { photos, error, loading } = usePhotosHook(
@@ -29,13 +30,7 @@ function App() {
     );
   }
 
-  return (
-    <div className="flex items-center justify-center h-screen">
-      <h1 className="text-2xl font-semibold text-green-600">
-        This page is running!!!
-      </h1>
-    </div>
-  );
+  return <PhotosGrid photos={photos} />;
 }
 
 export default App;
